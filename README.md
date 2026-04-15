@@ -17,4 +17,3 @@ Este proyecto analiza los stakeholders y los temas materiales ASG de una empresa
 [2] M. Naumann et al., “Sustainable ICT,” *Springer*, 2021.  
 [3] European Commission, “GDPR Regulation,” 2018.  
 
- Control de versiones (Commits recomendados)
