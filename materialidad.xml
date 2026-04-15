@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Archivo de análisis de materialidad para una consultora web -->
+<empresa_sostenible>
+
+    <!-- Definición de stakeholders con nivel de importancia -->
+    <stakeholders>
+        <stakeholder nombre="Clientes" importancia="alta">
+            Empresas que contratan servicios de desarrollo web.
+        </stakeholder>
+
+        <stakeholder nombre="UsuariosFinales" importancia="alta">
+            Personas que utilizan las aplicaciones web desarrolladas.
+        </stakeholder>
+
+        <stakeholder nombre="Desarrolladores" importancia="media">
+            Equipo técnico encargado del desarrollo y mantenimiento.
+        </stakeholder>
+    </stakeholders>
+
+    <!-- Definición de temas materiales ASG -->
+    <temas_materiales>
+
+        <tema_material tipo="Ambiental" impacto="alto">
+            <nombre>Eficiencia energética del código</nombre>
+            <descripcion>
+                Optimización del software para reducir consumo energético en servidores.
+            </descripcion>
+        </tema_material>
+
+        <tema_material tipo="Social" impacto="alto">
+            <nombre>Accesibilidad web</nombre>
+            <descripcion>
+                Desarrollo de aplicaciones accesibles para personas con discapacidad.
+            </descripcion>
+        </tema_material>
+
+        <tema_material tipo="Gobernanza" impacto="alto">
+            <nombre>Privacidad de datos</nombre>
+            <descripcion>
+                Protección de datos personales y cumplimiento de normativas como RGPD.
+            </descripcion>
+        </tema_material>
+
+    </temas_materiales>
+
+</empresa_sostenible>
